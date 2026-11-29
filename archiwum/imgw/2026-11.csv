@@ -6673,3 +6673,5 @@ czas_utc,zrodlo,stacja,wielkosc,wartosc,jednostka
 2026-11-29T15:30:00Z,imgw,254190190,wiatr_kierunek,133,deg
 2026-11-29T15:30:00Z,imgw,254190190,wilgotnosc,69.9,%
 2026-11-29T15:20:00Z,imgw,254190190,opad_10min,0,mm
+2026-11-29T15:30:00Z,imgw,154190050,stan_wody,513.0,cm
+2026-11-29T15:30:00Z,imgw,154190090,stan_wody,498.0,cm
