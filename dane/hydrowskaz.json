@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-11-29T08:54:23Z",
+ "pobrano": "2026-11-29T09:08:31Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-11-29",
@@ -15,14 +15,14 @@
      "czujnik": "Intensywnosc opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-11-29 09:45",
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 28,
-     "czas": "2026-11-29 09:45",
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     }
    ]
@@ -38,8 +38,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.71,
-     "czas": "2026-11-29 09:30",
+     "value": 5.69,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     }
    ]
@@ -55,8 +55,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.26,
-     "czas": "2026-11-29 09:30",
+     "value": 5.24,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     }
    ]
@@ -72,8 +72,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.17,
-     "czas": "2026-11-29 09:30",
+     "value": 5.15,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     }
    ]
@@ -89,29 +89,29 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 1.88,
-     "czas": "2026-11-29 09:45",
+     "value": 1.89,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     },
     {
-     "czujnik": "Suma opadu",
-     "jednostka": "mm",
-     "value": 493.01,
-     "czas": "2026-11-29 09:45",
+     "czujnik": "Poziom wody w m n.p.m",
+     "jednostka": "m n.p.m",
+     "value": 115.49,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     },
     {
      "czujnik": "Intensywność opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-11-29 09:45",
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     },
     {
-     "czujnik": "Poziom wody w m n.p.m",
-     "jednostka": "m n.p.m",
-     "value": 115.48,
-     "czas": "2026-11-29 09:45",
+     "czujnik": "Suma opadu",
+     "jednostka": "mm",
+     "value": 493.01,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     }
    ]
@@ -127,8 +127,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 0.86,
-     "czas": "2026-11-29 09:30",
+     "value": 0.84,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     }
    ]
@@ -144,8 +144,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 0.47,
-     "czas": "2026-11-29 09:30",
+     "value": 0.48,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     }
    ]
@@ -193,7 +193,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.81,
-     "czas": "2026-11-29 09:45",
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     }
    ]
@@ -209,22 +209,22 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.22,
-     "czas": "2026-11-29 09:30",
+     "value": 5.2,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 10.39,
-     "czas": "2026-11-29 09:30",
+     "value": 10.89,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     },
     {
      "czujnik": "Kierunek wiatru",
      "jednostka": "°",
-     "value": 311.1,
-     "czas": "2026-11-29 09:30",
+     "value": 307.2,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     }
    ]
@@ -241,21 +241,21 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.11,
-     "czas": "2026-11-29 09:45",
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     },
     {
      "czujnik": "Temperatura czujnika",
      "jednostka": "°C",
-     "value": -4,
-     "czas": "2026-11-29 09:45",
+     "value": -2,
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     },
     {
      "czujnik": "Poziom wody w m n.p.m.",
      "jednostka": "m n.p.m",
      "value": 3.95,
-     "czas": "2026-11-29 09:45",
+     "czas": "2026-11-29 10:00",
      "data": "2026-11-29"
     }
    ]
