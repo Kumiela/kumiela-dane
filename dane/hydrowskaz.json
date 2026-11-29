@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-11-29T22:52:17Z",
+ "pobrano": "2026-11-29T22:52:30Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-11-29",
@@ -94,9 +94,9 @@
      "data": "2026-11-29"
     },
     {
-     "czujnik": "Intensywność opadu",
-     "jednostka": "mm/h",
-     "value": 0,
+     "czujnik": "Poziom wody w m n.p.m",
+     "jednostka": "m n.p.m",
+     "value": 115.39,
      "czas": "2026-11-29 23:45",
      "data": "2026-11-29"
     },
@@ -108,9 +108,9 @@
      "data": "2026-11-29"
     },
     {
-     "czujnik": "Poziom wody w m n.p.m",
-     "jednostka": "m n.p.m",
-     "value": 115.39,
+     "czujnik": "Intensywność opadu",
+     "jednostka": "mm/h",
+     "value": 0,
      "czas": "2026-11-29 23:45",
      "data": "2026-11-29"
     }
