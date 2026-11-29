@@ -1,9 +1,9 @@
 {
- "pobrano": "2026-11-29T01:50:58Z",
+ "pobrano": "2026-11-29T02:05:05Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
-   "czas": "2026-11-29T01:40:00Z",
+   "czas": "2026-11-29T01:50:00Z",
    "stan_cm": 524.0,
    "ostrz": 590.0,
    "alarm": 610.0
@@ -17,15 +17,15 @@
   },
   "154190050": {
    "nazwa": "Nowe Batorowo (Zalew)",
-   "czas": "2026-11-29T01:40:00Z",
-   "stan_cm": 521.0,
+   "czas": "2026-11-29T01:50:00Z",
+   "stan_cm": 522.0,
    "ostrz": 590.0,
    "alarm": 630.0
   },
   "154190090": {
    "nazwa": "Tolkmicko (Zalew)",
-   "czas": "2026-11-29T01:40:00Z",
-   "stan_cm": 507.0,
+   "czas": "2026-11-29T01:50:00Z",
+   "stan_cm": 508.0,
    "ostrz": 590.0,
    "alarm": 630.0
   }
@@ -39,17 +39,17 @@
   "opad_czas": "2026-11-29T01:00:00Z",
   "temp_powietrza": "-4",
   "temp_powietrza_czas": "2026-11-29T01:10:00Z",
-  "temp_gruntu": "-5.1",
-  "temp_gruntu_czas": "2026-11-29T01:30:00Z",
-  "wiatr_sredni": "3.1",
-  "wiatr_sredni_czas": "2026-11-29T01:30:00Z",
-  "wiatr_max": "4.6",
-  "wiatr_max_czas": "2026-11-29T01:30:00Z",
-  "wiatr_kierunek": "138",
-  "wiatr_kierunek_czas": "2026-11-29T01:30:00Z",
-  "wilgotnosc": "75.6",
-  "wilgotnosc_czas": "2026-11-29T01:30:00Z",
+  "temp_gruntu": "-5.2",
+  "temp_gruntu_czas": "2026-11-29T01:50:00Z",
+  "wiatr_sredni": "3.5",
+  "wiatr_sredni_czas": "2026-11-29T01:50:00Z",
+  "wiatr_max": "6.6",
+  "wiatr_max_czas": "2026-11-29T01:50:00Z",
+  "wiatr_kierunek": "136",
+  "wiatr_kierunek_czas": "2026-11-29T01:50:00Z",
+  "wilgotnosc": "75.8",
+  "wilgotnosc_czas": "2026-11-29T01:50:00Z",
   "opad_10min": "0",
-  "opad_10min_czas": "2026-11-29T01:30:00Z"
+  "opad_10min_czas": "2026-11-29T01:40:00Z"
  }
 }

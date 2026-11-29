@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-11-29T01:50:58Z",
+ "pobrano": "2026-11-29T02:05:05Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-11-29",
@@ -39,7 +39,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.76,
-     "czas": "2026-11-29 02:30",
+     "czas": "2026-11-29 02:45",
      "data": "2026-11-29"
     }
    ]
@@ -55,8 +55,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.29,
-     "czas": "2026-11-29 02:30",
+     "value": 5.3,
+     "czas": "2026-11-29 02:45",
      "data": "2026-11-29"
     }
    ]
@@ -72,8 +72,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.23,
-     "czas": "2026-11-29 02:30",
+     "value": 5.24,
+     "czas": "2026-11-29 02:45",
      "data": "2026-11-29"
     }
    ]
@@ -101,16 +101,16 @@
      "data": "2026-11-29"
     },
     {
-     "czujnik": "Intensywność opadu",
-     "jednostka": "mm/h",
-     "value": 0,
+     "czujnik": "Suma opadu",
+     "jednostka": "mm",
+     "value": 493.01,
      "czas": "2026-11-29 02:45",
      "data": "2026-11-29"
     },
     {
-     "czujnik": "Suma opadu",
-     "jednostka": "mm",
-     "value": 493.01,
+     "czujnik": "Intensywność opadu",
+     "jednostka": "mm/h",
+     "value": 0,
      "czas": "2026-11-29 02:45",
      "data": "2026-11-29"
     }
@@ -128,7 +128,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.87,
-     "czas": "2026-11-29 02:30",
+     "czas": "2026-11-29 02:45",
      "data": "2026-11-29"
     }
    ]
@@ -145,7 +145,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.49,
-     "czas": "2026-11-29 02:30",
+     "czas": "2026-11-29 02:45",
      "data": "2026-11-29"
     }
    ]
@@ -159,24 +159,24 @@
    "ikona": 0,
    "sensory": [
     {
-     "czujnik": "Kierunek wiatru",
-     "jednostka": "°",
-     "value": 153.3,
-     "czas": "2026-11-29 02:30",
-     "data": "2026-11-29"
-    },
-    {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.14,
-     "czas": "2026-11-29 02:30",
+     "value": 5.13,
+     "czas": "2026-11-29 02:45",
      "data": "2026-11-29"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 7.69,
-     "czas": "2026-11-29 02:30",
+     "value": 8,
+     "czas": "2026-11-29 02:45",
+     "data": "2026-11-29"
+    },
+    {
+     "czujnik": "Kierunek wiatru",
+     "jednostka": "°",
+     "value": 137,
+     "czas": "2026-11-29 02:45",
      "data": "2026-11-29"
     }
    ]
@@ -209,22 +209,22 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.26,
-     "czas": "2026-11-29 02:30",
-     "data": "2026-11-29"
-    },
-    {
-     "czujnik": "Kierunek wiatru",
-     "jednostka": "°",
-     "value": 293.1,
-     "czas": "2026-11-29 02:30",
+     "value": 5.27,
+     "czas": "2026-11-29 02:45",
      "data": "2026-11-29"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 5,
-     "czas": "2026-11-29 02:30",
+     "value": 5.9,
+     "czas": "2026-11-29 02:45",
+     "data": "2026-11-29"
+    },
+    {
+     "czujnik": "Kierunek wiatru",
+     "jednostka": "°",
+     "value": 305.7,
+     "czas": "2026-11-29 02:45",
      "data": "2026-11-29"
     }
    ]
