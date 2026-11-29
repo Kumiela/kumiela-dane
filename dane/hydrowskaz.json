@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-11-29T00:11:39Z",
+ "pobrano": "2026-11-29T00:11:56Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-11-29",
@@ -101,16 +101,16 @@
      "data": "2026-11-29"
     },
     {
-     "czujnik": "Suma opadu",
-     "jednostka": "mm",
-     "value": 493.01,
+     "czujnik": "Intensywność opadu",
+     "jednostka": "mm/h",
+     "value": 0,
      "czas": "2026-11-29 01:00",
      "data": "2026-11-29"
     },
     {
-     "czujnik": "Intensywność opadu",
-     "jednostka": "mm/h",
-     "value": 0,
+     "czujnik": "Suma opadu",
+     "jednostka": "mm",
+     "value": 493.01,
      "czas": "2026-11-29 01:00",
      "data": "2026-11-29"
     }
