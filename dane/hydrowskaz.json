@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-11-29T13:25:12Z",
+ "pobrano": "2026-11-29T13:25:33Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-11-29",
@@ -214,16 +214,16 @@
      "data": "2026-11-29"
     },
     {
-     "czujnik": "Kierunek wiatru",
-     "jednostka": "°",
-     "value": 295,
+     "czujnik": "Prędkość wiatru",
+     "jednostka": "m/s",
+     "value": 8.69,
      "czas": "2026-11-29 14:15",
      "data": "2026-11-29"
     },
     {
-     "czujnik": "Prędkość wiatru",
-     "jednostka": "m/s",
-     "value": 8.69,
+     "czujnik": "Kierunek wiatru",
+     "jednostka": "°",
+     "value": 295,
      "czas": "2026-11-29 14:15",
      "data": "2026-11-29"
     }
