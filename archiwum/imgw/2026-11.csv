@@ -8040,3 +8040,12 @@ czas_utc,zrodlo,stacja,wielkosc,wartosc,jednostka
 2026-11-30T23:20:00Z,imgw,254190190,wiatr_kierunek,137,deg
 2026-11-30T23:20:00Z,imgw,254190190,wilgotnosc,83.9,%
 2026-11-30T23:10:00Z,imgw,254190190,opad_10min,0,mm
+2026-11-30T23:40:00Z,imgw,154190060,stan_wody,504.0,cm
+2026-11-30T23:40:00Z,imgw,154190050,stan_wody,501.0,cm
+2026-11-30T23:40:00Z,imgw,154190090,stan_wody,489.0,cm
+2026-11-30T23:30:00Z,imgw,254190190,temp_gruntu,-5.4,C
+2026-11-30T23:30:00Z,imgw,254190190,wiatr_sredni,3,m/s
+2026-11-30T23:30:00Z,imgw,254190190,wiatr_max,4,m/s
+2026-11-30T23:30:00Z,imgw,254190190,wiatr_kierunek,138,deg
+2026-11-30T23:30:00Z,imgw,254190190,wilgotnosc,84,%
+2026-11-30T23:30:00Z,imgw,254190190,opad_10min,0,mm
