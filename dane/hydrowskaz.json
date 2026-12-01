@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-01T15:50:53Z",
+ "pobrano": "2026-12-01T16:05:01Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-12-01",
@@ -39,7 +39,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.29,
-     "czas": "2026-12-01 16:30",
+     "czas": "2026-12-01 16:45",
      "data": "2026-12-01"
     }
    ]
@@ -55,8 +55,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.12,
-     "czas": "2026-12-01 16:30",
+     "value": 5.11,
+     "czas": "2026-12-01 16:45",
      "data": "2026-12-01"
     }
    ]
@@ -72,8 +72,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 4.99,
-     "czas": "2026-12-01 16:30",
+     "value": 4.98,
+     "czas": "2026-12-01 16:45",
      "data": "2026-12-01"
     }
    ]
@@ -128,7 +128,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.8,
-     "czas": "2026-12-01 16:30",
+     "czas": "2026-12-01 16:45",
      "data": "2026-12-01"
     }
    ]
@@ -145,7 +145,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.46,
-     "czas": "2026-12-01 16:30",
+     "czas": "2026-12-01 16:45",
      "data": "2026-12-01"
     }
    ]
@@ -209,22 +209,22 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.02,
-     "czas": "2026-12-01 16:30",
+     "value": 5.01,
+     "czas": "2026-12-01 16:45",
      "data": "2026-12-01"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 8.69,
-     "czas": "2026-12-01 16:30",
+     "value": 9.5,
+     "czas": "2026-12-01 16:45",
      "data": "2026-12-01"
     },
     {
      "czujnik": "Kierunek wiatru",
      "jednostka": "°",
-     "value": 313.2,
-     "czas": "2026-12-01 16:30",
+     "value": 312.7,
+     "czas": "2026-12-01 16:45",
      "data": "2026-12-01"
     }
    ]
