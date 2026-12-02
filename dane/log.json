@@ -1,7 +1,7 @@
 {
- "pobrano": "2026-12-02T13:33:40Z",
+ "pobrano": "2026-12-02T13:47:50Z",
  "zrodla": {
-  "hydrowskaz": "ok, 21 odczytów czujników, 21 nowych w archiwum",
-  "imgw": "11 nowych pomiarów"
+  "hydrowskaz": "BŁĄD: ValueError: brak zmiennej Stations",
+  "imgw": "10 nowych pomiarów"
  }
 }
