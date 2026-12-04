@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-04T09:07:17Z",
+ "pobrano": "2026-12-04T09:21:27Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
@@ -50,6 +50,6 @@
   "wilgotnosc": "96.8",
   "wilgotnosc_czas": "2026-12-04T08:50:00Z",
   "opad_10min": "0",
-  "opad_10min_czas": "2026-12-04T08:40:00Z"
+  "opad_10min_czas": "2026-12-04T08:50:00Z"
  }
 }
