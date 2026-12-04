@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-04T06:21:24Z",
+ "pobrano": "2026-12-04T07:17:19Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-12-04",
@@ -15,14 +15,14 @@
      "czujnik": "Intensywnosc opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-12-04 07:15",
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 28.43,
-     "czas": "2026-12-04 07:15",
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     }
    ]
@@ -39,7 +39,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.46,
-     "czas": "2026-12-04 07:15",
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     }
    ]
@@ -56,7 +56,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.32,
-     "czas": "2026-12-04 07:15",
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     }
    ]
@@ -72,8 +72,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.27,
-     "czas": "2026-12-04 07:15",
+     "value": 5.28,
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     }
    ]
@@ -89,29 +89,29 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 1.64,
-     "czas": "2026-12-04 07:15",
+     "value": 1.65,
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     },
     {
      "czujnik": "Poziom wody w m n.p.m",
      "jednostka": "m n.p.m",
-     "value": 115.24,
-     "czas": "2026-12-04 07:15",
+     "value": 115.25,
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     },
     {
      "czujnik": "Intensywność opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-12-04 07:15",
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 493.54,
-     "czas": "2026-12-04 07:15",
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     }
    ]
@@ -127,8 +127,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 0.71,
-     "czas": "2026-12-04 07:15",
+     "value": 0.69,
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     }
    ]
@@ -144,8 +144,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 0.4,
-     "czas": "2026-12-04 07:15",
+     "value": 0.42,
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     }
    ]
@@ -161,22 +161,22 @@
     {
      "czujnik": "Kierunek wiatru",
      "jednostka": "°",
-     "value": 206.1,
-     "czas": "2026-12-04 07:15",
+     "value": 215.8,
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     },
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.22,
-     "czas": "2026-12-04 07:15",
+     "value": 5.23,
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
      "value": 3.29,
-     "czas": "2026-12-04 07:15",
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     }
    ]
@@ -193,7 +193,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.71,
-     "czas": "2026-12-04 07:15",
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     }
    ]
@@ -210,21 +210,21 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.32,
-     "czas": "2026-12-04 07:15",
-     "data": "2026-12-04"
-    },
-    {
-     "czujnik": "Prędkość wiatru",
-     "jednostka": "m/s",
-     "value": 4.69,
-     "czas": "2026-12-04 07:15",
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     },
     {
      "czujnik": "Kierunek wiatru",
      "jednostka": "°",
-     "value": 319.5,
-     "czas": "2026-12-04 07:15",
+     "value": 315.3,
+     "czas": "2026-12-04 08:00",
+     "data": "2026-12-04"
+    },
+    {
+     "czujnik": "Prędkość wiatru",
+     "jednostka": "m/s",
+     "value": 4.09,
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     }
    ]
@@ -240,22 +240,22 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 0.14,
-     "czas": "2026-12-04 07:00",
+     "value": 0.15,
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     },
     {
      "czujnik": "Temperatura czujnika",
      "jednostka": "°C",
      "value": 1,
-     "czas": "2026-12-04 07:00",
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     },
     {
      "czujnik": "Poziom wody w m n.p.m.",
      "jednostka": "m n.p.m",
-     "value": 3.98,
-     "czas": "2026-12-04 07:00",
+     "value": 3.99,
+     "czas": "2026-12-04 08:00",
      "data": "2026-12-04"
     }
    ]
