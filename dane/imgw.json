@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-05T12:25:04Z",
+ "pobrano": "2026-12-05T12:25:26Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
@@ -37,8 +37,8 @@
   "opad_24h": 0.0,
   "opad_1h": 0.0,
   "opad_czas": "2026-12-05T12:00:00Z",
-  "temp_powietrza": "2.9",
-  "temp_powietrza_czas": "2026-12-05T11:10:00Z",
+  "temp_powietrza": "2.5",
+  "temp_powietrza_czas": "2026-12-05T12:10:00Z",
   "temp_gruntu": "1.9",
   "temp_gruntu_czas": "2026-12-04T08:50:00Z",
   "wiatr_sredni": "1.7",
