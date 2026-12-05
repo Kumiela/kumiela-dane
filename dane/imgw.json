@@ -1,10 +1,10 @@
 {
- "pobrano": "2026-12-05T17:51:52Z",
+ "pobrano": "2026-12-05T18:06:03Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
-   "czas": "2026-12-05T17:40:00Z",
-   "stan_cm": 527.0,
+   "czas": "2026-12-05T17:50:00Z",
+   "stan_cm": 526.0,
    "ostrz": 590.0,
    "alarm": 610.0
   },
@@ -17,14 +17,14 @@
   },
   "154190050": {
    "nazwa": "Nowe Batorowo (Zalew)",
-   "czas": "2026-12-05T17:40:00Z",
+   "czas": "2026-12-05T17:50:00Z",
    "stan_cm": 525.0,
    "ostrz": 590.0,
    "alarm": 630.0
   },
   "154190090": {
    "nazwa": "Tolkmicko (Zalew)",
-   "czas": "2026-12-05T17:40:00Z",
+   "czas": "2026-12-05T17:50:00Z",
    "stan_cm": 511.0,
    "ostrz": 590.0,
    "alarm": 630.0
@@ -50,6 +50,6 @@
   "wilgotnosc": "96.8",
   "wilgotnosc_czas": "2026-12-04T08:50:00Z",
   "opad_10min": "0",
-  "opad_10min_czas": "2026-12-05T17:30:00Z"
+  "opad_10min_czas": "2026-12-05T17:40:00Z"
  }
 }
