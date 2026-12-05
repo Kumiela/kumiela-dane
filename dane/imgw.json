@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-05T04:07:42Z",
+ "pobrano": "2026-12-05T04:07:58Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
@@ -10,8 +10,8 @@
   },
   "154190080": {
    "nazwa": "Żukowo (jez. Drużno)",
-   "czas": "2026-12-05T03:00:00Z",
-   "stan_cm": 555.0,
+   "czas": "2026-12-05T04:00:00Z",
+   "stan_cm": 556.0,
    "ostrz": null,
    "alarm": null
   },
