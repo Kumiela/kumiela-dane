@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-06T07:29:35Z",
+ "pobrano": "2026-12-06T07:29:51Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
@@ -17,8 +17,8 @@
   },
   "154190050": {
    "nazwa": "Nowe Batorowo (Zalew)",
-   "czas": "2026-12-06T07:10:00Z",
-   "stan_cm": 519.0,
+   "czas": "2026-12-06T07:20:00Z",
+   "stan_cm": 520.0,
    "ostrz": 590.0,
    "alarm": 630.0
   },
