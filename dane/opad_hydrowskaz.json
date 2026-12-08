@@ -1,19 +1,19 @@
 {
- "pobrano": "2026-12-08T09:03:54Z",
+ "pobrano": "2026-12-08T09:18:03Z",
  "uwaga": "opad liczony z różnic licznika „Suma opadu” Hydrowskazu; null = za mało danych albo licznik wyzerowany",
  "138": {
-  "czas": "2026-12-08T08:45Z",
+  "czas": "2026-12-08T09:00Z",
   "licznik_mm": 32.84,
   "opad_1h": 0.0,
-  "opad_3h": 0.57,
-  "opad_6h": 1.73,
+  "opad_3h": 0.3,
+  "opad_6h": 1.69,
   "opad_24h": 3.07
  },
  "127": {
-  "czas": "2026-12-08T08:45Z",
+  "czas": "2026-12-08T09:00Z",
   "licznik_mm": 499.57,
   "opad_1h": 0.0,
-  "opad_3h": 0.47,
+  "opad_3h": 0.35,
   "opad_6h": 2.38,
   "opad_24h": 4.41
  }
