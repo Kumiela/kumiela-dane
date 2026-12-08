@@ -1,31 +1,31 @@
 {
- "pobrano": "2026-12-08T12:29:49Z",
+ "pobrano": "2026-12-08T12:43:58Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
-   "czas": "2026-12-08T12:20:00Z",
-   "stan_cm": 544.0,
+   "czas": "2026-12-08T12:30:00Z",
+   "stan_cm": 547.0,
    "ostrz": 590.0,
    "alarm": 610.0
   },
   "154190080": {
    "nazwa": "Żukowo (jez. Drużno)",
-   "czas": "2026-12-08T12:20:00Z",
-   "stan_cm": 545.0,
+   "czas": "2026-12-08T12:30:00Z",
+   "stan_cm": 547.0,
    "ostrz": null,
    "alarm": null
   },
   "154190050": {
    "nazwa": "Nowe Batorowo (Zalew)",
-   "czas": "2026-12-08T12:20:00Z",
-   "stan_cm": 550.0,
+   "czas": "2026-12-08T12:30:00Z",
+   "stan_cm": 554.0,
    "ostrz": 590.0,
    "alarm": 630.0
   },
   "154190090": {
    "nazwa": "Tolkmicko (Zalew)",
-   "czas": "2026-12-08T12:20:00Z",
-   "stan_cm": 526.0,
+   "czas": "2026-12-08T12:30:00Z",
+   "stan_cm": 534.0,
    "ostrz": 590.0,
    "alarm": 630.0
   }
@@ -50,6 +50,6 @@
   "wilgotnosc": "96.8",
   "wilgotnosc_czas": "2026-12-04T08:50:00Z",
   "opad_10min": "0",
-  "opad_10min_czas": "2026-12-08T12:10:00Z"
+  "opad_10min_czas": "2026-12-08T12:20:00Z"
  }
 }
