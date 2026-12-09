@@ -1,10 +1,10 @@
 {
- "pobrano": "2026-12-09T20:09:33Z",
+ "pobrano": "2026-12-09T20:17:07Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
-   "czas": "2026-12-09T20:00:00Z",
-   "stan_cm": 529.0,
+   "czas": "2026-12-09T20:10:00Z",
+   "stan_cm": 530.0,
    "ostrz": 590.0,
    "alarm": 610.0
   },
@@ -17,8 +17,8 @@
   },
   "154190050": {
    "nazwa": "Nowe Batorowo (Zalew)",
-   "czas": "2026-12-09T20:00:00Z",
-   "stan_cm": 529.0,
+   "czas": "2026-12-09T20:10:00Z",
+   "stan_cm": 530.0,
    "ostrz": 590.0,
    "alarm": 630.0
   },
@@ -36,7 +36,7 @@
   "opad_12h": 0.0,
   "opad_24h": 0.0,
   "opad_1h": 0.0,
-  "opad_czas": "2026-12-09T19:00:00Z",
+  "opad_czas": "2026-12-09T20:00:00Z",
   "temp_powietrza": "-0.4",
   "temp_powietrza_czas": "2026-12-09T19:10:00Z",
   "temp_gruntu": "1.9",
