@@ -1,7 +1,7 @@
 {
- "pobrano": "2026-12-09T11:55:30Z",
+ "pobrano": "2026-12-09T12:10:38Z",
  "zrodla": {
-  "hydrowskaz": "ok, 21 odczytów czujników, 10 nowych w archiwum",
-  "imgw": "0 nowych pomiarów; błędy: hydro 154190060: The read operation timed out | hydro 154190080: HTTP Error 500: Internal Server Error | hydro 154190050: HTTP Error 500: Internal Server Error | hydro 154190090: The read operation timed out | meteo opad: HTTP Error 500: Internal Server Error"
+  "hydrowskaz": "ok, 21 odczytów czujników, 21 nowych w archiwum",
+  "imgw": "9 nowych pomiarów"
  }
 }
