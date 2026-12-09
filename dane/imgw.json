@@ -1,14 +1,6 @@
 {
- "pobrano": "2026-12-09T12:24:45Z",
- "hydro": {
-  "154190060": {
-   "nazwa": "Elbląg (rz. Elbląg)",
-   "czas": "2026-12-09T11:20:00Z",
-   "stan_cm": 548.0,
-   "ostrz": 590.0,
-   "alarm": 610.0
-  }
- },
+ "pobrano": "2026-12-09T12:40:25Z",
+ "hydro": {},
  "meteo": {
   "temp_powietrza": "2.7",
   "temp_powietrza_czas": "2026-12-09T11:10:00Z",
