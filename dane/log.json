@@ -1,7 +1,7 @@
 {
- "pobrano": "2026-12-09T11:04:52Z",
+ "pobrano": "2026-12-09T11:41:22Z",
  "zrodla": {
-  "hydrowskaz": "ok, 21 odczytów czujników, 11 nowych w archiwum",
-  "imgw": "5 nowych pomiarów"
+  "hydrowskaz": "ok, 21 odczytów czujników, 21 nowych w archiwum",
+  "imgw": "2 nowych pomiarów; błędy: hydro 154190060: HTTP Error 500: Internal Server Error | hydro 154190080: HTTP Error 500: Internal Server Error | hydro 154190050: HTTP Error 500: Internal Server Error | hydro 154190090: HTTP Error 500: Internal Server Error | meteo opad: HTTP Error 500: Internal Server Error"
  }
 }
