@@ -5644,3 +5644,7 @@ czas_utc,zrodlo,stacja,wielkosc,wartosc,jednostka
 2026-12-10T10:20:00Z,imgw,154190090,stan_wody,499.0,cm
 2026-12-10T10:10:00Z,imgw,254190190,temp_powietrza,0.3,C
 2026-12-10T10:10:00Z,imgw,254190190,opad_10min,0,mm
+2026-12-10T10:40:00Z,imgw,154190060,stan_wody,511.0,cm
+2026-12-10T10:40:00Z,imgw,154190050,stan_wody,507.0,cm
+2026-12-10T10:40:00Z,imgw,154190090,stan_wody,499.0,cm
+2026-12-10T10:20:00Z,imgw,254190190,opad_10min,0,mm
