@@ -6030,3 +6030,8 @@ czas_utc,zrodlo,stacja,wielkosc,wartosc,jednostka
 2026-12-11T06:00:00Z,imgw,254190190,opad_1h,0.0,mm
 2026-12-11T06:00:00Z,imgw,254190190,opad_doba_do_6utc,5.1,mm
 2026-12-11T06:00:00Z,imgw,254190190,opad_10min,0,mm
+2026-12-11T06:20:00Z,imgw,154190060,stan_wody,536.0,cm
+2026-12-11T06:20:00Z,imgw,154190050,stan_wody,537.0,cm
+2026-12-11T06:20:00Z,imgw,154190090,stan_wody,522.0,cm
+2026-12-11T06:10:00Z,imgw,254190190,temp_powietrza,0.2,C
+2026-12-11T06:10:00Z,imgw,254190190,opad_10min,0,mm
