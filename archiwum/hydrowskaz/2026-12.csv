@@ -16965,3 +16965,22 @@ czas_utc,stacja_id,stacja,czujnik,wartosc,jednostka
 2026-12-12T18:45Z,135,ATSHM10 - Ujście,Poziom wody,5.79,m
 2026-12-12T18:45Z,135,ATSHM10 - Ujście,Prędkość wiatru,5.3,m/s
 2026-12-12T18:45Z,135,ATSHM10 - Ujście,Kierunek wiatru,103.3,°
+2026-12-12T19:00Z,138,ATSHM01 - jezioro Drużno,Intensywnosc opadu,0.04,mm/h
+2026-12-12T19:00Z,138,ATSHM01 - jezioro Drużno,Suma opadu,52.08,mm
+2026-12-12T19:00Z,139,ATSHM02 - Dojazdowa,Poziom wody,5.72,m
+2026-12-12T19:00Z,130,ATSHM03 - Most Unii,Poziom wody,5.75,m
+2026-12-12T19:00Z,131,ATSHM04 - Nowakowo - Batorowo,Poziom wody,5.75,m
+2026-12-12T19:00Z,127,ATSHM05 - jezioro Goplanica,Poziom wody,1.57,m
+2026-12-12T19:00Z,127,ATSHM05 - jezioro Goplanica,Poziom wody w m n.p.m,115.17,m n.p.m
+2026-12-12T19:00Z,127,ATSHM05 - jezioro Goplanica,Intensywność opadu,0,mm/h
+2026-12-12T19:00Z,127,ATSHM05 - jezioro Goplanica,Suma opadu,21.76,mm
+2026-12-12T19:00Z,132,ATSHM06 - Marymoncka,Poziom wody,0.75,m
+2026-12-12T19:00Z,133,ATSHM07 - Górnośląska,Poziom wody,0.43,m
+2026-12-12T19:00Z,136,ATSHM08 - Piaski,Kierunek wiatru,276.7,°
+2026-12-12T19:00Z,136,ATSHM08 - Piaski,Poziom wody,5.6,m
+2026-12-12T19:00Z,136,ATSHM08 - Piaski,Prędkość wiatru,7.59,m/s
+2026-12-12T19:00Z,137,ATSHM09 - Mazurska,Poziom wody,0.77,m
+2026-12-12T19:00Z,135,ATSHM10 - Ujście,Poziom wody,5.75,m
+2026-12-12T19:00Z,135,ATSHM10 - Ujście,Prędkość wiatru,5.8,m/s
+2026-12-12T19:00Z,135,ATSHM10 - Ujście,Kierunek wiatru,107.1,°
+2026-12-12T19:00Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody w m n.p.m.,6.44,m n.p.m
