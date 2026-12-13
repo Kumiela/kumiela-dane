@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-13T19:49:20Z",
+ "pobrano": "2026-12-13T20:03:29Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-12-13",
@@ -39,7 +39,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.63,
-     "czas": "2026-12-13 20:30",
+     "czas": "2026-12-13 20:45",
      "data": "2026-12-13"
     }
    ]
@@ -55,8 +55,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.55,
-     "czas": "2026-12-13 20:30",
+     "value": 5.54,
+     "czas": "2026-12-13 20:45",
      "data": "2026-12-13"
     }
    ]
@@ -72,8 +72,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.5,
-     "czas": "2026-12-13 20:30",
+     "value": 5.49,
+     "czas": "2026-12-13 20:45",
      "data": "2026-12-13"
     }
    ]
@@ -128,7 +128,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.74,
-     "czas": "2026-12-13 20:30",
+     "czas": "2026-12-13 20:45",
      "data": "2026-12-13"
     }
    ]
@@ -145,7 +145,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.42,
-     "czas": "2026-12-13 20:30",
+     "czas": "2026-12-13 20:45",
      "data": "2026-12-13"
     }
    ]
@@ -161,22 +161,22 @@
     {
      "czujnik": "Kierunek wiatru",
      "jednostka": "°",
-     "value": 203.3,
-     "czas": "2026-12-13 20:30",
+     "value": 305.7,
+     "czas": "2026-12-13 20:45",
      "data": "2026-12-13"
     },
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.46,
-     "czas": "2026-12-13 20:30",
+     "czas": "2026-12-13 20:45",
      "data": "2026-12-13"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 3.7,
-     "czas": "2026-12-13 20:30",
+     "value": 2.1,
+     "czas": "2026-12-13 20:45",
      "data": "2026-12-13"
     }
    ]
@@ -210,21 +210,21 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.53,
-     "czas": "2026-12-13 20:30",
+     "czas": "2026-12-13 20:45",
      "data": "2026-12-13"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 3.29,
-     "czas": "2026-12-13 20:30",
+     "value": 3.4,
+     "czas": "2026-12-13 20:45",
      "data": "2026-12-13"
     },
     {
      "czujnik": "Kierunek wiatru",
      "jednostka": "°",
-     "value": 332,
-     "czas": "2026-12-13 20:30",
+     "value": 332.7,
+     "czas": "2026-12-13 20:45",
      "data": "2026-12-13"
     }
    ]
