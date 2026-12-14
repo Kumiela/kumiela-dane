@@ -7772,3 +7772,6 @@ czas_utc,zrodlo,stacja,wielkosc,wartosc,jednostka
 2026-12-14T20:00:00Z,imgw,254190190,opad_12h,0.4,mm
 2026-12-14T20:00:00Z,imgw,254190190,opad_24h,0.4,mm
 2026-12-14T20:00:00Z,imgw,254190190,opad_1h,0.0,mm
+2026-12-14T20:20:00Z,imgw,154190060,stan_wody,554.0,cm
+2026-12-14T20:20:00Z,imgw,154190050,stan_wody,553.0,cm
+2026-12-14T20:20:00Z,imgw,154190090,stan_wody,541.0,cm
