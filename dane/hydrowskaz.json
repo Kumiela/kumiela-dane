@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-14T11:36:14Z",
+ "pobrano": "2026-12-14T11:50:23Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-12-14",
@@ -15,14 +15,14 @@
      "czujnik": "Intensywnosc opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-12-14 12:30",
+     "czas": "2026-12-14 12:45",
      "data": "2026-12-14"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 53.67,
-     "czas": "2026-12-14 12:30",
+     "czas": "2026-12-14 12:45",
      "data": "2026-12-14"
     }
    ]
@@ -90,28 +90,28 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 1.58,
-     "czas": "2026-12-14 12:30",
+     "czas": "2026-12-14 12:45",
      "data": "2026-12-14"
     },
     {
      "czujnik": "Poziom wody w m n.p.m",
      "jednostka": "m n.p.m",
      "value": 115.18,
-     "czas": "2026-12-14 12:30",
+     "czas": "2026-12-14 12:45",
      "data": "2026-12-14"
     },
     {
      "czujnik": "Intensywność opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-12-14 12:30",
+     "czas": "2026-12-14 12:45",
      "data": "2026-12-14"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 27.62,
-     "czas": "2026-12-14 12:30",
+     "czas": "2026-12-14 12:45",
      "data": "2026-12-14"
     }
    ]
@@ -193,7 +193,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.73,
-     "czas": "2026-12-14 12:30",
+     "czas": "2026-12-14 12:45",
      "data": "2026-12-14"
     }
    ]
@@ -240,22 +240,22 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 0.07,
-     "czas": "2026-12-14 12:30",
+     "value": 0.09,
+     "czas": "2026-12-14 12:45",
      "data": "2026-12-14"
     },
     {
      "czujnik": "Temperatura czujnika",
      "jednostka": "°C",
      "value": 2,
-     "czas": "2026-12-14 12:30",
+     "czas": "2026-12-14 12:45",
      "data": "2026-12-14"
     },
     {
      "czujnik": "Poziom wody w m n.p.m.",
      "jednostka": "m n.p.m",
-     "value": 3.91,
-     "czas": "2026-12-14 12:30",
+     "value": 3.93,
+     "czas": "2026-12-14 12:45",
      "data": "2026-12-14"
     }
    ]
