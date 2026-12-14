@@ -1,7 +1,7 @@
 {
- "pobrano": "2026-12-14T13:23:47Z",
+ "pobrano": "2026-12-14T13:37:55Z",
  "zrodla": {
   "hydrowskaz": "ok, 21 odczytów czujników, 21 nowych w archiwum",
-  "imgw": "6 nowych pomiarów; błędy: hydro 154190060: <urlopen error [Errno -2] Name or service not known> | hydro 154190080: <urlopen error [Errno -2] Name or service not known> | hydro 154190050: <urlopen error [Errno -2] Name or service not known>"
+  "imgw": "4 nowych pomiarów"
  }
 }
