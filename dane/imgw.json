@@ -1,55 +1,55 @@
 {
- "pobrano": "2026-12-15T18:36:14Z",
+ "pobrano": "2026-12-15T19:20:12Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
-   "czas": "2026-12-15T18:20:00Z",
-   "stan_cm": 517.0,
+   "czas": "2026-12-15T19:10:00Z",
+   "stan_cm": 514.0,
    "ostrz": 590.0,
    "alarm": 610.0
   },
   "154190080": {
    "nazwa": "Żukowo (jez. Drużno)",
-   "czas": "2026-12-15T18:00:00Z",
+   "czas": "2026-12-15T19:00:00Z",
    "stan_cm": 570.0,
    "ostrz": null,
    "alarm": null
   },
   "154190050": {
    "nazwa": "Nowe Batorowo (Zalew)",
-   "czas": "2026-12-15T18:20:00Z",
-   "stan_cm": 513.0,
+   "czas": "2026-12-15T19:10:00Z",
+   "stan_cm": 510.0,
    "ostrz": 590.0,
    "alarm": 630.0
   },
   "154190090": {
    "nazwa": "Tolkmicko (Zalew)",
-   "czas": "2026-12-15T18:20:00Z",
-   "stan_cm": 507.0,
+   "czas": "2026-12-15T19:10:00Z",
+   "stan_cm": 502.0,
    "ostrz": 590.0,
    "alarm": 630.0
   }
  },
  "meteo": {
-  "opad_3h": 3.2,
-  "opad_6h": 3.6,
-  "opad_12h": 3.6,
-  "opad_24h": 3.6,
-  "opad_1h": 1.1,
-  "opad_czas": "2026-12-15T18:00:00Z",
+  "opad_3h": 2.0,
+  "opad_6h": 3.8,
+  "opad_12h": 3.8,
+  "opad_24h": 3.8,
+  "opad_1h": 0.2,
+  "opad_czas": "2026-12-15T19:00:00Z",
   "temp_powietrza": "0.7",
   "temp_powietrza_czas": "2026-12-15T18:10:00Z",
   "temp_gruntu": "0.4",
-  "temp_gruntu_czas": "2026-12-15T18:20:00Z",
-  "wiatr_sredni": "3.2",
-  "wiatr_sredni_czas": "2026-12-15T18:20:00Z",
-  "wiatr_max": "5.3",
-  "wiatr_max_czas": "2026-12-15T18:20:00Z",
-  "wiatr_kierunek": "184",
-  "wiatr_kierunek_czas": "2026-12-15T18:20:00Z",
-  "wilgotnosc": "97.4",
-  "wilgotnosc_czas": "2026-12-15T18:20:00Z",
-  "opad_10min": "0.1",
-  "opad_10min_czas": "2026-12-15T18:10:00Z"
+  "temp_gruntu_czas": "2026-12-15T19:00:00Z",
+  "wiatr_sredni": "2.5",
+  "wiatr_sredni_czas": "2026-12-15T19:00:00Z",
+  "wiatr_max": "4.5",
+  "wiatr_max_czas": "2026-12-15T19:00:00Z",
+  "wiatr_kierunek": "179",
+  "wiatr_kierunek_czas": "2026-12-15T19:00:00Z",
+  "wilgotnosc": "97.2",
+  "wilgotnosc_czas": "2026-12-15T19:00:00Z",
+  "opad_10min": "0",
+  "opad_10min_czas": "2026-12-15T19:00:00Z"
  }
 }
