@@ -7904,3 +7904,6 @@ czas_utc,zrodlo,stacja,wielkosc,wartosc,jednostka
 2026-12-15T04:20:00Z,imgw,154190060,stan_wody,542.0,cm
 2026-12-15T04:20:00Z,imgw,154190050,stan_wody,539.0,cm
 2026-12-15T04:20:00Z,imgw,154190090,stan_wody,527.0,cm
+2026-12-15T04:40:00Z,imgw,154190060,stan_wody,541.0,cm
+2026-12-15T04:40:00Z,imgw,154190050,stan_wody,542.0,cm
+2026-12-15T04:40:00Z,imgw,154190090,stan_wody,527.0,cm
