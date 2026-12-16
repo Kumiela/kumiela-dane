@@ -1,9 +1,9 @@
 {
- "pobrano": "2026-12-16T21:38:10Z",
+ "pobrano": "2026-12-16T21:38:24Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
-   "czas": "2026-12-16T21:30:00Z",
+   "czas": "2026-12-16T21:20:00Z",
    "stan_cm": 527.0,
    "ostrz": 590.0,
    "alarm": 610.0
@@ -24,7 +24,7 @@
   },
   "154190090": {
    "nazwa": "Tolkmicko (Zalew)",
-   "czas": "2026-12-16T21:30:00Z",
+   "czas": "2026-12-16T21:20:00Z",
    "stan_cm": 512.0,
    "ostrz": 590.0,
    "alarm": 630.0
@@ -50,6 +50,6 @@
   "wilgotnosc": "96.2",
   "wilgotnosc_czas": "2026-12-16T21:20:00Z",
   "opad_10min": "0",
-  "opad_10min_czas": "2026-12-16T21:10:00Z"
+  "opad_10min_czas": "2026-12-16T21:20:00Z"
  }
 }
