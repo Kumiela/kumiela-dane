@@ -1,7 +1,7 @@
 {
- "pobrano": "2026-12-18T09:41:46Z",
+ "pobrano": "2026-12-18T09:55:55Z",
  "zrodla": {
   "hydrowskaz": "ok, 21 odczytów czujników, 13 nowych w archiwum",
-  "imgw": "10 nowych pomiarów"
+  "imgw": "8 nowych pomiarów; błędy: hydro 154190060: <urlopen error [Errno -5] No address associated with hostname>"
  }
 }
