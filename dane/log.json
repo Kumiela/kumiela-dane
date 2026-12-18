@@ -1,7 +1,7 @@
 {
- "pobrano": "2026-12-18T16:21:38Z",
+ "pobrano": "2026-12-18T16:36:19Z",
  "zrodla": {
-  "hydrowskaz": "BŁĄD: URLError: <urlopen error timed out>",
-  "imgw": "0 nowych pomiarów"
+  "hydrowskaz": "ok, 21 odczytów czujników, 21 nowych w archiwum",
+  "imgw": "9 nowych pomiarów"
  }
 }
