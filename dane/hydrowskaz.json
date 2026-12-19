@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-19T03:14:27Z",
+ "pobrano": "2026-12-19T03:14:46Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-12-19",
@@ -94,9 +94,9 @@
      "data": "2026-12-19"
     },
     {
-     "czujnik": "Poziom wody w m n.p.m",
-     "jednostka": "m n.p.m",
-     "value": 115.32,
+     "czujnik": "Suma opadu",
+     "jednostka": "mm",
+     "value": 33.86,
      "czas": "2026-12-19 04:00",
      "data": "2026-12-19"
     },
@@ -108,9 +108,9 @@
      "data": "2026-12-19"
     },
     {
-     "czujnik": "Suma opadu",
-     "jednostka": "mm",
-     "value": 33.86,
+     "czujnik": "Poziom wody w m n.p.m",
+     "jednostka": "m n.p.m",
+     "value": 115.32,
      "czas": "2026-12-19 04:00",
      "data": "2026-12-19"
     }
@@ -159,13 +159,6 @@
    "ikona": 0,
    "sensory": [
     {
-     "czujnik": "Kierunek wiatru",
-     "jednostka": "°",
-     "value": 113.5,
-     "czas": "2026-12-19 04:00",
-     "data": "2026-12-19"
-    },
-    {
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.25,
@@ -176,6 +169,13 @@
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
      "value": 3.29,
+     "czas": "2026-12-19 04:00",
+     "data": "2026-12-19"
+    },
+    {
+     "czujnik": "Kierunek wiatru",
+     "jednostka": "°",
+     "value": 113.5,
      "czas": "2026-12-19 04:00",
      "data": "2026-12-19"
     }
