@@ -28945,3 +28945,14 @@ czas_utc,stacja_id,stacja,czujnik,wartosc,jednostka
 2026-12-19T19:45Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody,0.21,m
 2026-12-19T19:45Z,338,ATSHM11 - Związku Jaszczurczego,Temperatura czujnika,3,°C
 2026-12-19T19:45Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody w m n.p.m.,4.05,m n.p.m
+2026-12-19T19:45Z,139,ATSHM02 - Dojazdowa,Poziom wody,5.31,m
+2026-12-19T19:45Z,130,ATSHM03 - Most Unii,Poziom wody,5.38,m
+2026-12-19T19:45Z,131,ATSHM04 - Nowakowo - Batorowo,Poziom wody,5.32,m
+2026-12-19T19:45Z,132,ATSHM06 - Marymoncka,Poziom wody,1.09,m
+2026-12-19T19:45Z,133,ATSHM07 - Górnośląska,Poziom wody,0.6,m
+2026-12-19T19:45Z,136,ATSHM08 - Piaski,Poziom wody,5.23,m
+2026-12-19T19:45Z,136,ATSHM08 - Piaski,Prędkość wiatru,0.4,m/s
+2026-12-19T19:45Z,136,ATSHM08 - Piaski,Kierunek wiatru,178,°
+2026-12-19T19:45Z,135,ATSHM10 - Ujście,Poziom wody,5.36,m
+2026-12-19T19:45Z,135,ATSHM10 - Ujście,Prędkość wiatru,2.2,m/s
+2026-12-19T19:45Z,135,ATSHM10 - Ujście,Kierunek wiatru,326.6,°
