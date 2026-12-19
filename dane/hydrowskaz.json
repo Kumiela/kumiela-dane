@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-19T21:16:03Z",
+ "pobrano": "2026-12-19T21:30:10Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-12-19",
@@ -15,14 +15,14 @@
      "czujnik": "Intensywnosc opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 59.45,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     }
    ]
@@ -39,7 +39,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.31,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     }
    ]
@@ -56,7 +56,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.38,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     }
    ]
@@ -72,8 +72,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.33,
-     "czas": "2026-12-19 22:00",
+     "value": 5.34,
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     }
    ]
@@ -90,28 +90,28 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 1.76,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     },
     {
      "czujnik": "Poziom wody w m n.p.m",
      "jednostka": "m n.p.m",
      "value": 115.36,
-     "czas": "2026-12-19 22:00",
-     "data": "2026-12-19"
-    },
-    {
-     "czujnik": "Intensywność opadu",
-     "jednostka": "mm/h",
-     "value": 0,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 33.86,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
+     "data": "2026-12-19"
+    },
+    {
+     "czujnik": "Intensywność opadu",
+     "jednostka": "mm/h",
+     "value": 0,
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     }
    ]
@@ -127,8 +127,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 1.09,
-     "czas": "2026-12-19 22:00",
+     "value": 1.08,
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     }
    ]
@@ -145,7 +145,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.6,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     }
    ]
@@ -193,7 +193,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.76,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     }
    ]
@@ -210,21 +210,21 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.37,
-     "czas": "2026-12-19 22:00",
-     "data": "2026-12-19"
-    },
-    {
-     "czujnik": "Kierunek wiatru",
-     "jednostka": "°",
-     "value": 346.5,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 1,
-     "czas": "2026-12-19 22:00",
+     "value": 1.2,
+     "czas": "2026-12-19 22:15",
+     "data": "2026-12-19"
+    },
+    {
+     "czujnik": "Kierunek wiatru",
+     "jednostka": "°",
+     "value": 40.5,
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     }
    ]
@@ -241,21 +241,21 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.21,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     },
     {
      "czujnik": "Temperatura czujnika",
      "jednostka": "°C",
      "value": 2,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     },
     {
      "czujnik": "Poziom wody w m n.p.m.",
      "jednostka": "m n.p.m",
      "value": 4.05,
-     "czas": "2026-12-19 22:00",
+     "czas": "2026-12-19 22:15",
      "data": "2026-12-19"
     }
    ]
