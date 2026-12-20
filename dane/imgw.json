@@ -1,31 +1,31 @@
 {
- "pobrano": "2026-12-20T21:53:49Z",
+ "pobrano": "2026-12-20T22:07:56Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
-   "czas": "2026-12-20T21:40:00Z",
+   "czas": "2026-12-20T22:00:00Z",
    "stan_cm": 534.0,
    "ostrz": 590.0,
    "alarm": 610.0
   },
   "154190080": {
    "nazwa": "Żukowo (jez. Drużno)",
-   "czas": "2026-12-20T21:00:00Z",
+   "czas": "2026-12-20T22:00:00Z",
    "stan_cm": 569.0,
    "ostrz": null,
    "alarm": null
   },
   "154190050": {
    "nazwa": "Nowe Batorowo (Zalew)",
-   "czas": "2026-12-20T21:40:00Z",
-   "stan_cm": 533.0,
+   "czas": "2026-12-20T22:00:00Z",
+   "stan_cm": 532.0,
    "ostrz": 590.0,
    "alarm": 630.0
   },
   "154190090": {
    "nazwa": "Tolkmicko (Zalew)",
-   "czas": "2026-12-20T21:40:00Z",
-   "stan_cm": 518.0,
+   "czas": "2026-12-20T22:00:00Z",
+   "stan_cm": 519.0,
    "ostrz": 590.0,
    "alarm": 630.0
   }
@@ -38,18 +38,18 @@
   "opad_1h": 0.0,
   "opad_czas": "2026-12-20T21:00:00Z",
   "temp_powietrza": "8.8",
-  "temp_powietrza_czas": "2026-12-20T21:30:00Z",
-  "temp_gruntu": "7.9",
-  "temp_gruntu_czas": "2026-12-20T21:30:00Z",
+  "temp_powietrza_czas": "2026-12-20T21:50:00Z",
+  "temp_gruntu": "8.1",
+  "temp_gruntu_czas": "2026-12-20T21:50:00Z",
   "wiatr_sredni": "3.6",
-  "wiatr_sredni_czas": "2026-12-20T21:30:00Z",
-  "wiatr_max": "5.7",
-  "wiatr_max_czas": "2026-12-20T21:30:00Z",
+  "wiatr_sredni_czas": "2026-12-20T21:50:00Z",
+  "wiatr_max": "7.2",
+  "wiatr_max_czas": "2026-12-20T21:50:00Z",
   "wiatr_kierunek": "123",
-  "wiatr_kierunek_czas": "2026-12-20T21:30:00Z",
-  "wilgotnosc": "80.9",
-  "wilgotnosc_czas": "2026-12-20T21:30:00Z",
+  "wiatr_kierunek_czas": "2026-12-20T21:50:00Z",
+  "wilgotnosc": "81",
+  "wilgotnosc_czas": "2026-12-20T21:50:00Z",
   "opad_10min": "0",
-  "opad_10min_czas": "2026-12-20T21:30:00Z"
+  "opad_10min_czas": "2026-12-20T21:40:00Z"
  }
 }
