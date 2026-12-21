@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-21T21:03:51Z",
+ "pobrano": "2026-12-21T21:17:59Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-12-21",
@@ -15,14 +15,14 @@
      "czujnik": "Intensywnosc opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-12-21 21:45",
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 59.45,
-     "czas": "2026-12-21 21:45",
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     }
    ]
@@ -38,8 +38,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.29,
-     "czas": "2026-12-21 21:45",
+     "value": 5.3,
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     }
    ]
@@ -72,8 +72,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.3,
-     "czas": "2026-12-21 21:45",
+     "value": 5.29,
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     }
    ]
@@ -90,28 +90,28 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 1.55,
-     "czas": "2026-12-21 21:45",
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     },
     {
      "czujnik": "Poziom wody w m n.p.m",
      "jednostka": "m n.p.m",
      "value": 115.15,
-     "czas": "2026-12-21 21:45",
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 33.9,
-     "czas": "2026-12-21 21:45",
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     },
     {
      "czujnik": "Intensywność opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-12-21 21:45",
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     }
    ]
@@ -128,7 +128,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.91,
-     "czas": "2026-12-21 21:45",
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     }
    ]
@@ -145,7 +145,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.5,
-     "czas": "2026-12-21 21:45",
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     }
    ]
@@ -161,22 +161,22 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.2,
-     "czas": "2026-12-21 21:45",
+     "value": 5.21,
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 3.7,
-     "czas": "2026-12-21 21:45",
+     "value": 3.5,
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     },
     {
      "czujnik": "Kierunek wiatru",
      "jednostka": "°",
-     "value": 174.3,
-     "czas": "2026-12-21 21:45",
+     "value": 224.3,
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     }
    ]
@@ -209,22 +209,22 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.33,
-     "czas": "2026-12-21 21:45",
+     "value": 5.32,
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 2.59,
-     "czas": "2026-12-21 21:45",
+     "value": 4.09,
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     },
     {
      "czujnik": "Kierunek wiatru",
      "jednostka": "°",
-     "value": 344.6,
-     "czas": "2026-12-21 21:45",
+     "value": 319.1,
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     }
    ]
@@ -241,21 +241,21 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.15,
-     "czas": "2026-12-21 21:45",
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     },
     {
      "czujnik": "Temperatura czujnika",
      "jednostka": "°C",
      "value": 5,
-     "czas": "2026-12-21 21:45",
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     },
     {
      "czujnik": "Poziom wody w m n.p.m.",
      "jednostka": "m n.p.m",
      "value": 3.99,
-     "czas": "2026-12-21 21:45",
+     "czas": "2026-12-21 22:00",
      "data": "2026-12-21"
     }
    ]
