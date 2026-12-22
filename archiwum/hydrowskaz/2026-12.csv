@@ -34706,3 +34706,13 @@ czas_utc,stacja_id,stacja,czujnik,wartosc,jednostka
 2026-12-22T21:30Z,135,ATSHM10 - Ujście,Poziom wody,5.42,m
 2026-12-22T21:30Z,135,ATSHM10 - Ujście,Prędkość wiatru,4,m/s
 2026-12-22T21:30Z,135,ATSHM10 - Ujście,Kierunek wiatru,160.6,°
+2026-12-22T21:45Z,138,ATSHM01 - jezioro Drużno,Intensywnosc opadu,0,mm/h
+2026-12-22T21:45Z,138,ATSHM01 - jezioro Drużno,Suma opadu,59.92,mm
+2026-12-22T21:45Z,127,ATSHM05 - jezioro Goplanica,Poziom wody,1.5,m
+2026-12-22T21:45Z,127,ATSHM05 - jezioro Goplanica,Intensywność opadu,0,mm/h
+2026-12-22T21:45Z,127,ATSHM05 - jezioro Goplanica,Suma opadu,34.31,mm
+2026-12-22T21:45Z,127,ATSHM05 - jezioro Goplanica,Poziom wody w m n.p.m,115.1,m n.p.m
+2026-12-22T21:45Z,137,ATSHM09 - Mazurska,Poziom wody,0.7,m
+2026-12-22T21:45Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody,0.12,m
+2026-12-22T21:45Z,338,ATSHM11 - Związku Jaszczurczego,Temperatura czujnika,5,°C
+2026-12-22T21:45Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody w m n.p.m.,3.96,m n.p.m
