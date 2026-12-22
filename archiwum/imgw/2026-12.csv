@@ -15486,3 +15486,4 @@ czas_utc,zrodlo,stacja,wielkosc,wartosc,jednostka
 2026-12-22T04:50:00Z,imgw,254190190,wiatr_kierunek,0,deg
 2026-12-22T04:50:00Z,imgw,254190190,wilgotnosc,94.2,%
 2026-12-22T04:40:00Z,imgw,254190190,opad_10min,0,mm
+2026-12-22T05:00:00Z,imgw,154190050,stan_wody,527.0,cm
