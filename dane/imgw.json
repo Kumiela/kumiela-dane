@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-23T01:14:56Z",
+ "pobrano": "2026-12-23T01:15:18Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
@@ -39,16 +39,16 @@
   "opad_czas": "2026-12-23T01:00:00Z",
   "temp_powietrza": "5.2",
   "temp_powietrza_czas": "2026-12-23T00:50:00Z",
-  "temp_gruntu": "4.7",
-  "temp_gruntu_czas": "2026-12-23T00:50:00Z",
-  "wiatr_sredni": "2.2",
-  "wiatr_sredni_czas": "2026-12-23T00:50:00Z",
-  "wiatr_max": "4.2",
-  "wiatr_max_czas": "2026-12-23T00:50:00Z",
-  "wiatr_kierunek": "330",
-  "wiatr_kierunek_czas": "2026-12-23T00:50:00Z",
-  "wilgotnosc": "94.5",
-  "wilgotnosc_czas": "2026-12-23T00:50:00Z",
+  "temp_gruntu": "4.8",
+  "temp_gruntu_czas": "2026-12-23T01:00:00Z",
+  "wiatr_sredni": "2.7",
+  "wiatr_sredni_czas": "2026-12-23T01:00:00Z",
+  "wiatr_max": "4",
+  "wiatr_max_czas": "2026-12-23T01:00:00Z",
+  "wiatr_kierunek": "338",
+  "wiatr_kierunek_czas": "2026-12-23T01:00:00Z",
+  "wilgotnosc": "93.7",
+  "wilgotnosc_czas": "2026-12-23T01:00:00Z",
   "opad_10min": "0",
   "opad_10min_czas": "2026-12-23T00:50:00Z"
  }
