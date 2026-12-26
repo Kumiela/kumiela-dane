@@ -66,10 +66,11 @@ Ostatni odczyt, z którego korzysta strona o Kumieli. Pliki są nadpisywane przy
 ### `DZIENNIK.md`
 
 Ręczny dziennik zdarzeń: awarie, przerwy, zmiany w zbieraczu, nietypowe sytuacje pogodowe i hydrologiczne. Potrzebny do interpretacji danych.
-Strona o rzece Kumiela (Hommel, Dzikuska) w Elblągu: [kumiela.pl](https://kumiela.pl)
 
 ## Ograniczenia
 
 - Hydrowskaz mierzy **stany** wody, a nie przepływy.
 - Nie są znane sposób kalibracji czujników ani rzędne ich zer.
 - Pomiary nie są weryfikowane. To surowe dane operacyjne, które mogą zawierać błędy czujników.
+
+Strona o rzece Kumiela (Hommel, Dzikuska) w Elblągu: [kumiela.pl](https://kumiela.pl)
