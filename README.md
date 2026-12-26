@@ -66,6 +66,7 @@ Ostatni odczyt, z którego korzysta strona o Kumieli. Pliki są nadpisywane przy
 ### `DZIENNIK.md`
 
 Ręczny dziennik zdarzeń: awarie, przerwy, zmiany w zbieraczu, nietypowe sytuacje pogodowe i hydrologiczne. Potrzebny do interpretacji danych.
+Strona o rzece Kumiela (Hommel, Dzikuska) w Elblągu: [kumiela.pl](https://kumiela.pl)
 
 ## Ograniczenia
 
