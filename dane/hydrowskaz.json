@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-26T21:13:13Z",
+ "pobrano": "2026-12-26T21:27:20Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-12-26",
@@ -15,14 +15,14 @@
      "czujnik": "Intensywnosc opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:16",
      "data": "2026-12-26"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
-     "value": 62.73,
-     "czas": "2026-12-26 22:00",
+     "value": 62.74,
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     }
    ]
@@ -39,7 +39,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.25,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     }
    ]
@@ -90,28 +90,28 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 1.48,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     },
     {
      "czujnik": "Intensywność opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
-     "value": 39.47,
-     "czas": "2026-12-26 22:00",
+     "value": 39.52,
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     },
     {
      "czujnik": "Poziom wody w m n.p.m",
      "jednostka": "m n.p.m",
      "value": 115.08,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     }
    ]
@@ -128,7 +128,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.78,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     }
    ]
@@ -145,7 +145,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.44,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     }
    ]
@@ -161,22 +161,22 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.08,
-     "czas": "2026-12-26 22:00",
+     "value": 5.07,
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 5.59,
-     "czas": "2026-12-26 22:00",
+     "value": 5.69,
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     },
     {
      "czujnik": "Kierunek wiatru",
      "jednostka": "°",
-     "value": 167.1,
-     "czas": "2026-12-26 22:00",
+     "value": 169.6,
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     }
    ]
@@ -193,7 +193,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.69,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     }
    ]
@@ -210,21 +210,21 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.18,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
      "value": 9.5,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     },
     {
      "czujnik": "Kierunek wiatru",
      "jednostka": "°",
-     "value": 316.2,
-     "czas": "2026-12-26 22:00",
+     "value": 315.2,
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     }
    ]
@@ -241,21 +241,21 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.11,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     },
     {
      "czujnik": "Temperatura czujnika",
      "jednostka": "°C",
      "value": 4,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     },
     {
      "czujnik": "Poziom wody w m n.p.m.",
      "jednostka": "m n.p.m",
      "value": 3.95,
-     "czas": "2026-12-26 22:00",
+     "czas": "2026-12-26 22:15",
      "data": "2026-12-26"
     }
    ]
