@@ -17919,3 +17919,12 @@ czas_utc,zrodlo,stacja,wielkosc,wartosc,jednostka
 2026-12-28T00:20:00Z,imgw,254190190,wiatr_kierunek,171,deg
 2026-12-28T00:20:00Z,imgw,254190190,wilgotnosc,84.5,%
 2026-12-28T00:10:00Z,imgw,254190190,opad_10min,0,mm
+2026-12-28T00:40:00Z,imgw,154190060,stan_wody,503.0,cm
+2026-12-28T00:40:00Z,imgw,154190050,stan_wody,501.0,cm
+2026-12-28T00:00:00Z,imgw,254190190,temp_powietrza,3.7,C
+2026-12-28T00:30:00Z,imgw,254190190,temp_gruntu,3.1,C
+2026-12-28T00:30:00Z,imgw,254190190,wiatr_sredni,2.4,m/s
+2026-12-28T00:30:00Z,imgw,254190190,wiatr_max,3.7,m/s
+2026-12-28T00:30:00Z,imgw,254190190,wiatr_kierunek,175,deg
+2026-12-28T00:30:00Z,imgw,254190190,wilgotnosc,85,%
+2026-12-28T00:30:00Z,imgw,254190190,opad_10min,0,mm
