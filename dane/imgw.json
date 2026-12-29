@@ -1,10 +1,10 @@
 {
- "pobrano": "2026-12-29T01:10:53Z",
+ "pobrano": "2026-12-29T01:25:01Z",
  "hydro": {
   "154190060": {
    "nazwa": "Elbląg (rz. Elbląg)",
-   "czas": "2026-12-29T01:00:00Z",
-   "stan_cm": 519.0,
+   "czas": "2026-12-29T01:10:00Z",
+   "stan_cm": 520.0,
    "ostrz": 590.0,
    "alarm": 610.0
   },
@@ -17,8 +17,8 @@
   },
   "154190050": {
    "nazwa": "Nowe Batorowo (Zalew)",
-   "czas": "2026-12-29T01:00:00Z",
-   "stan_cm": 519.0,
+   "czas": "2026-12-29T01:10:00Z",
+   "stan_cm": 520.0,
    "ostrz": 590.0,
    "alarm": 630.0
   }
@@ -30,19 +30,19 @@
   "opad_24h": 2.1,
   "opad_1h": 0.0,
   "opad_czas": "2026-12-29T01:00:00Z",
-  "temp_powietrza": "4.9",
-  "temp_powietrza_czas": "2026-12-29T00:20:00Z",
-  "temp_gruntu": "4.4",
-  "temp_gruntu_czas": "2026-12-29T00:50:00Z",
-  "wiatr_sredni": "3.2",
-  "wiatr_sredni_czas": "2026-12-29T00:50:00Z",
-  "wiatr_max": "6.6",
-  "wiatr_max_czas": "2026-12-29T00:50:00Z",
-  "wiatr_kierunek": "230",
-  "wiatr_kierunek_czas": "2026-12-29T00:50:00Z",
-  "wilgotnosc": "89.3",
-  "wilgotnosc_czas": "2026-12-29T00:50:00Z",
+  "temp_powietrza": "5",
+  "temp_powietrza_czas": "2026-12-29T00:40:00Z",
+  "temp_gruntu": "4.3",
+  "temp_gruntu_czas": "2026-12-29T01:10:00Z",
+  "wiatr_sredni": "2.4",
+  "wiatr_sredni_czas": "2026-12-29T01:10:00Z",
+  "wiatr_max": "5.4",
+  "wiatr_max_czas": "2026-12-29T01:10:00Z",
+  "wiatr_kierunek": "233",
+  "wiatr_kierunek_czas": "2026-12-29T01:10:00Z",
+  "wilgotnosc": "89.8",
+  "wilgotnosc_czas": "2026-12-29T01:10:00Z",
   "opad_10min": "0",
-  "opad_10min_czas": "2026-12-29T00:50:00Z"
+  "opad_10min_czas": "2026-12-29T01:00:00Z"
  }
 }
