@@ -1,5 +1,5 @@
 {
- "pobrano": "2026-12-29T16:40:52Z",
+ "pobrano": "2026-12-29T16:55:01Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2026-12-29",
@@ -15,14 +15,14 @@
      "czujnik": "Intensywnosc opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-12-29 17:30",
+     "czas": "2026-12-29 17:45",
      "data": "2026-12-29"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 66.55,
-     "czas": "2026-12-29 17:30",
+     "czas": "2026-12-29 17:45",
      "data": "2026-12-29"
     }
    ]
@@ -89,29 +89,29 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 1.55,
-     "czas": "2026-12-29 17:30",
+     "value": 1.56,
+     "czas": "2026-12-29 17:45",
      "data": "2026-12-29"
     },
     {
      "czujnik": "Intensywność opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2026-12-29 17:30",
+     "czas": "2026-12-29 17:45",
      "data": "2026-12-29"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 46.91,
-     "czas": "2026-12-29 17:30",
+     "czas": "2026-12-29 17:45",
      "data": "2026-12-29"
     },
     {
      "czujnik": "Poziom wody w m n.p.m",
      "jednostka": "m n.p.m",
-     "value": 115.15,
-     "czas": "2026-12-29 17:30",
+     "value": 115.16,
+     "czas": "2026-12-29 17:45",
      "data": "2026-12-29"
     }
    ]
@@ -192,8 +192,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 0.71,
-     "czas": "2026-12-29 17:30",
+     "value": 0.72,
+     "czas": "2026-12-29 17:45",
      "data": "2026-12-29"
     }
    ]
@@ -241,21 +241,21 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.14,
-     "czas": "2026-12-29 17:30",
+     "czas": "2026-12-29 17:45",
      "data": "2026-12-29"
     },
     {
      "czujnik": "Temperatura czujnika",
      "jednostka": "°C",
-     "value": 5,
-     "czas": "2026-12-29 17:30",
+     "value": 4,
+     "czas": "2026-12-29 17:45",
      "data": "2026-12-29"
     },
     {
      "czujnik": "Poziom wody w m n.p.m.",
      "jednostka": "m n.p.m",
      "value": 3.98,
-     "czas": "2026-12-29 17:30",
+     "czas": "2026-12-29 17:45",
      "data": "2026-12-29"
     }
    ]
