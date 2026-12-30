@@ -1,7 +1,7 @@
 {
- "pobrano": "2026-12-30T11:44:06Z",
+ "pobrano": "2026-12-30T11:59:09Z",
  "zrodla": {
   "hydrowskaz": "ok, 20 odczytów czujników, 20 nowych w archiwum",
-  "imgw": "0 nowych pomiarów; błędy: hydro 154190060: <urlopen error [Errno -3] Temporary failure in name resolution> | hydro 154190080: <urlopen error [Errno -3] Temporary failure in name resolution> | hydro 154190050: <urlopen error [Errno -3] Temporary failure in name resolution> | hydro 154190090: <urlopen error [Errno -3] Temporary failure in name resolution> | meteo opad: <urlopen error [Errno -3] Temporary failure in name resolution> | meteo telemetria: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  "imgw": "17 nowych pomiarów"
  }
 }
