@@ -19,3 +19,20 @@ czas_utc,stacja_id,stacja,czujnik,wartosc,jednostka
 2026-12-31T21:00Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody,0.23,m
 2027-01-01T03:30Z,338,ATSHM11 - Związku Jaszczurczego,Temperatura czujnika,3,°C
 2027-01-01T03:30Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody w m n.p.m.,6.44,m n.p.m
+2027-01-01T03:45Z,139,ATSHM02 - Dojazdowa,Poziom wody,5.27,m
+2027-01-01T03:45Z,131,ATSHM04 - Nowakowo - Batorowo,Poziom wody,5.36,m
+2027-01-01T03:45Z,127,ATSHM05 - jezioro Goplanica,Poziom wody,1.68,m
+2027-01-01T03:45Z,127,ATSHM05 - jezioro Goplanica,Poziom wody w m n.p.m,115.28,m n.p.m
+2027-01-01T03:45Z,127,ATSHM05 - jezioro Goplanica,Suma opadu,58.74,mm
+2027-01-01T03:45Z,127,ATSHM05 - jezioro Goplanica,Intensywność opadu,0,mm/h
+2027-01-01T03:45Z,132,ATSHM06 - Marymoncka,Poziom wody,1.13,m
+2027-01-01T03:45Z,133,ATSHM07 - Górnośląska,Poziom wody,0.6,m
+2027-01-01T03:45Z,136,ATSHM08 - Piaski,Poziom wody,5.35,m
+2027-01-01T03:45Z,136,ATSHM08 - Piaski,Prędkość wiatru,5.19,m/s
+2027-01-01T03:45Z,136,ATSHM08 - Piaski,Kierunek wiatru,211.6,°
+2027-01-01T03:45Z,137,ATSHM09 - Mazurska,Poziom wody,0.76,m
+2027-01-01T03:45Z,135,ATSHM10 - Ujście,Poziom wody,5.41,m
+2027-01-01T03:45Z,135,ATSHM10 - Ujście,Prędkość wiatru,6.3,m/s
+2027-01-01T03:45Z,135,ATSHM10 - Ujście,Kierunek wiatru,337.2,°
+2027-01-01T03:45Z,338,ATSHM11 - Związku Jaszczurczego,Temperatura czujnika,3,°C
+2027-01-01T03:45Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody w m n.p.m.,6.44,m n.p.m

@@ -1,5 +1,5 @@
 {
- "pobrano": "2027-01-01T03:42:13Z",
+ "pobrano": "2027-01-01T03:56:21Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2027-01-01",
@@ -39,7 +39,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.27,
-     "czas": "2027-01-01 04:30",
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     }
    ]
@@ -72,8 +72,8 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.38,
-     "czas": "2027-01-01 04:30",
+     "value": 5.36,
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     }
    ]
@@ -90,28 +90,28 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 1.68,
-     "czas": "2027-01-01 04:30",
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     },
     {
      "czujnik": "Poziom wody w m n.p.m",
      "jednostka": "m n.p.m",
      "value": 115.28,
-     "czas": "2027-01-01 04:30",
-     "data": "2027-01-01"
-    },
-    {
-     "czujnik": "Intensywność opadu",
-     "jednostka": "mm/h",
-     "value": 0,
-     "czas": "2027-01-01 04:30",
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 58.74,
-     "czas": "2027-01-01 04:30",
+     "czas": "2027-01-01 04:45",
+     "data": "2027-01-01"
+    },
+    {
+     "czujnik": "Intensywność opadu",
+     "jednostka": "mm/h",
+     "value": 0,
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     }
    ]
@@ -128,7 +128,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 1.13,
-     "czas": "2027-01-01 04:30",
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     }
    ]
@@ -145,7 +145,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.6,
-     "czas": "2027-01-01 04:30",
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     }
    ]
@@ -159,24 +159,24 @@
    "ikona": 0,
    "sensory": [
     {
-     "czujnik": "Kierunek wiatru",
-     "jednostka": "°",
-     "value": 246.5,
-     "czas": "2027-01-01 04:30",
-     "data": "2027-01-01"
-    },
-    {
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 5.35,
-     "czas": "2027-01-01 04:30",
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 5.69,
-     "czas": "2027-01-01 04:30",
+     "value": 5.19,
+     "czas": "2027-01-01 04:45",
+     "data": "2027-01-01"
+    },
+    {
+     "czujnik": "Kierunek wiatru",
+     "jednostka": "°",
+     "value": 211.6,
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     }
    ]
@@ -193,7 +193,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.76,
-     "czas": "2027-01-01 04:30",
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     }
    ]
@@ -209,22 +209,22 @@
     {
      "czujnik": "Poziom wody",
      "jednostka": "m",
-     "value": 5.42,
-     "czas": "2027-01-01 04:30",
-     "data": "2027-01-01"
-    },
-    {
-     "czujnik": "Kierunek wiatru",
-     "jednostka": "°",
-     "value": 357.6,
-     "czas": "2027-01-01 04:30",
+     "value": 5.41,
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     },
     {
      "czujnik": "Prędkość wiatru",
      "jednostka": "m/s",
-     "value": 5.4,
-     "czas": "2027-01-01 04:30",
+     "value": 6.3,
+     "czas": "2027-01-01 04:45",
+     "data": "2027-01-01"
+    },
+    {
+     "czujnik": "Kierunek wiatru",
+     "jednostka": "°",
+     "value": 337.2,
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     }
    ]
@@ -248,14 +248,14 @@
      "czujnik": "Temperatura czujnika",
      "jednostka": "°C",
      "value": 3,
-     "czas": "2027-01-01 04:30",
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     },
     {
      "czujnik": "Poziom wody w m n.p.m.",
      "jednostka": "m n.p.m",
      "value": 6.44,
-     "czas": "2027-01-01 04:30",
+     "czas": "2027-01-01 04:45",
      "data": "2027-01-01"
     }
    ]
