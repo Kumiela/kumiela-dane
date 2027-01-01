@@ -87,3 +87,10 @@ czas_utc,stacja_id,stacja,czujnik,wartosc,jednostka
 2027-01-01T04:30Z,135,ATSHM10 - Ujście,Kierunek wiatru,336.1,°
 2027-01-01T04:30Z,338,ATSHM11 - Związku Jaszczurczego,Temperatura czujnika,2,°C
 2027-01-01T04:30Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody w m n.p.m.,6.44,m n.p.m
+2027-01-01T04:45Z,127,ATSHM05 - jezioro Goplanica,Poziom wody,1.68,m
+2027-01-01T04:45Z,127,ATSHM05 - jezioro Goplanica,Suma opadu,58.74,mm
+2027-01-01T04:45Z,127,ATSHM05 - jezioro Goplanica,Intensywność opadu,0,mm/h
+2027-01-01T04:45Z,127,ATSHM05 - jezioro Goplanica,Poziom wody w m n.p.m,115.28,m n.p.m
+2027-01-01T04:45Z,137,ATSHM09 - Mazurska,Poziom wody,0.76,m
+2027-01-01T04:45Z,338,ATSHM11 - Związku Jaszczurczego,Temperatura czujnika,2,°C
+2027-01-01T04:45Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody w m n.p.m.,6.44,m n.p.m

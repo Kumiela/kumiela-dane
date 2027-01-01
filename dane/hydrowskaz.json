@@ -1,5 +1,5 @@
 {
- "pobrano": "2027-01-01T04:38:47Z",
+ "pobrano": "2027-01-01T04:52:56Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2027-01-01",
@@ -90,28 +90,28 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 1.68,
-     "czas": "2027-01-01 05:30",
+     "czas": "2027-01-01 05:45",
      "data": "2027-01-01"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
      "value": 58.74,
-     "czas": "2027-01-01 05:30",
+     "czas": "2027-01-01 05:45",
      "data": "2027-01-01"
     },
     {
      "czujnik": "Intensywność opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2027-01-01 05:30",
+     "czas": "2027-01-01 05:45",
      "data": "2027-01-01"
     },
     {
      "czujnik": "Poziom wody w m n.p.m",
      "jednostka": "m n.p.m",
      "value": 115.28,
-     "czas": "2027-01-01 05:30",
+     "czas": "2027-01-01 05:45",
      "data": "2027-01-01"
     }
    ]
@@ -193,7 +193,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.76,
-     "czas": "2027-01-01 05:30",
+     "czas": "2027-01-01 05:45",
      "data": "2027-01-01"
     }
    ]
@@ -248,14 +248,14 @@
      "czujnik": "Temperatura czujnika",
      "jednostka": "°C",
      "value": 2,
-     "czas": "2027-01-01 05:30",
+     "czas": "2027-01-01 05:45",
      "data": "2027-01-01"
     },
     {
      "czujnik": "Poziom wody w m n.p.m.",
      "jednostka": "m n.p.m",
      "value": 6.44,
-     "czas": "2027-01-01 05:30",
+     "czas": "2027-01-01 05:45",
      "data": "2027-01-01"
     }
    ]
