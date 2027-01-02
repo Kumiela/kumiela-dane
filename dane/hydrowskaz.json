@@ -1,5 +1,5 @@
 {
- "pobrano": "2027-01-02T09:41:23Z",
+ "pobrano": "2027-01-02T09:55:32Z",
  "zrodlo": "https://elblag.hydrowskaz.pl/",
  "Stations": {
   "teraz": "2027-01-02",
@@ -14,15 +14,15 @@
     {
      "czujnik": "Intensywnosc opadu",
      "jednostka": "mm/h",
-     "value": 0,
-     "czas": "2027-01-02 10:30",
+     "value": 0.02,
+     "czas": "2027-01-02 10:45",
      "data": "2027-01-02"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
-     "value": 0.68,
-     "czas": "2027-01-02 10:30",
+     "value": 0.89,
+     "czas": "2027-01-02 10:45",
      "data": "2027-01-02"
     }
    ]
@@ -90,28 +90,28 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 1.62,
-     "czas": "2027-01-02 10:30",
+     "czas": "2027-01-02 10:45",
      "data": "2027-01-02"
     },
     {
      "czujnik": "Poziom wody w m n.p.m",
      "jednostka": "m n.p.m",
      "value": 115.22,
-     "czas": "2027-01-02 10:30",
+     "czas": "2027-01-02 10:45",
      "data": "2027-01-02"
     },
     {
      "czujnik": "Intensywność opadu",
      "jednostka": "mm/h",
      "value": 0,
-     "czas": "2027-01-02 10:30",
+     "czas": "2027-01-02 10:45",
      "data": "2027-01-02"
     },
     {
      "czujnik": "Suma opadu",
      "jednostka": "mm",
-     "value": 60.25,
-     "czas": "2027-01-02 10:30",
+     "value": 60.45,
+     "czas": "2027-01-02 10:45",
      "data": "2027-01-02"
     }
    ]
@@ -193,7 +193,7 @@
      "czujnik": "Poziom wody",
      "jednostka": "m",
      "value": 0.73,
-     "czas": "2027-01-02 10:30",
+     "czas": "2027-01-02 10:45",
      "data": "2027-01-02"
     }
    ]
@@ -248,14 +248,14 @@
      "czujnik": "Temperatura czujnika",
      "jednostka": "°C",
      "value": 3,
-     "czas": "2027-01-02 10:30",
+     "czas": "2027-01-02 10:45",
      "data": "2027-01-02"
     },
     {
      "czujnik": "Poziom wody w m n.p.m.",
      "jednostka": "m n.p.m",
      "value": 6.44,
-     "czas": "2027-01-02 10:30",
+     "czas": "2027-01-02 10:45",
      "data": "2027-01-02"
     }
    ]
