@@ -405,3 +405,12 @@ czas_utc,stacja_id,stacja,czujnik,wartosc,jednostka
 2027-01-02T02:30Z,135,ATSHM10 - Ujście,Prędkość wiatru,11.3,m/s
 2027-01-02T02:30Z,338,ATSHM11 - Związku Jaszczurczego,Temperatura czujnika,3,°C
 2027-01-02T02:30Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody w m n.p.m.,6.44,m n.p.m
+2027-01-02T02:45Z,138,ATSHM01 - jezioro Drużno,Intensywnosc opadu,0,mm/h
+2027-01-02T02:45Z,138,ATSHM01 - jezioro Drużno,Suma opadu,0,mm
+2027-01-02T02:45Z,127,ATSHM05 - jezioro Goplanica,Poziom wody,1.64,m
+2027-01-02T02:45Z,127,ATSHM05 - jezioro Goplanica,Suma opadu,58.74,mm
+2027-01-02T02:45Z,127,ATSHM05 - jezioro Goplanica,Intensywność opadu,0,mm/h
+2027-01-02T02:45Z,127,ATSHM05 - jezioro Goplanica,Poziom wody w m n.p.m,115.24,m n.p.m
+2027-01-02T02:45Z,137,ATSHM09 - Mazurska,Poziom wody,0.73,m
+2027-01-02T02:45Z,338,ATSHM11 - Związku Jaszczurczego,Temperatura czujnika,3,°C
+2027-01-02T02:45Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody w m n.p.m.,6.44,m n.p.m
