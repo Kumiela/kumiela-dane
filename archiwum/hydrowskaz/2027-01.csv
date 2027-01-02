@@ -509,3 +509,22 @@ czas_utc,stacja_id,stacja,czujnik,wartosc,jednostka
 2027-01-02T09:45Z,137,ATSHM09 - Mazurska,Poziom wody,0.73,m
 2027-01-02T09:45Z,338,ATSHM11 - Związku Jaszczurczego,Temperatura czujnika,3,°C
 2027-01-02T09:45Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody w m n.p.m.,6.44,m n.p.m
+2027-01-02T10:00Z,138,ATSHM01 - jezioro Drużno,Intensywnosc opadu,0,mm/h
+2027-01-02T10:00Z,138,ATSHM01 - jezioro Drużno,Suma opadu,1,mm
+2027-01-02T10:00Z,139,ATSHM02 - Dojazdowa,Poziom wody,5.13,m
+2027-01-02T10:00Z,131,ATSHM04 - Nowakowo - Batorowo,Poziom wody,5.32,m
+2027-01-02T10:00Z,127,ATSHM05 - jezioro Goplanica,Poziom wody,1.62,m
+2027-01-02T10:00Z,127,ATSHM05 - jezioro Goplanica,Poziom wody w m n.p.m,115.22,m n.p.m
+2027-01-02T10:00Z,127,ATSHM05 - jezioro Goplanica,Intensywność opadu,0,mm/h
+2027-01-02T10:00Z,127,ATSHM05 - jezioro Goplanica,Suma opadu,60.75,mm
+2027-01-02T10:00Z,132,ATSHM06 - Marymoncka,Poziom wody,0.94,m
+2027-01-02T10:00Z,133,ATSHM07 - Górnośląska,Poziom wody,0.51,m
+2027-01-02T10:00Z,136,ATSHM08 - Piaski,Kierunek wiatru,133.3,°
+2027-01-02T10:00Z,136,ATSHM08 - Piaski,Poziom wody,5.26,m
+2027-01-02T10:00Z,136,ATSHM08 - Piaski,Prędkość wiatru,9.1,m/s
+2027-01-02T10:00Z,137,ATSHM09 - Mazurska,Poziom wody,0.74,m
+2027-01-02T10:00Z,135,ATSHM10 - Ujście,Poziom wody,5.36,m
+2027-01-02T10:00Z,135,ATSHM10 - Ujście,Kierunek wiatru,294.8,°
+2027-01-02T10:00Z,135,ATSHM10 - Ujście,Prędkość wiatru,10.3,m/s
+2027-01-02T10:00Z,338,ATSHM11 - Związku Jaszczurczego,Temperatura czujnika,3,°C
+2027-01-02T10:00Z,338,ATSHM11 - Związku Jaszczurczego,Poziom wody w m n.p.m.,6.44,m n.p.m
